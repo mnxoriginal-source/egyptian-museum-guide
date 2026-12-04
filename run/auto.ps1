@@ -21,6 +21,9 @@ function Install-WithWinget($id, $what) {
     Update-Path
 }
 
+# Files from a downloaded ZIP are marked "from the internet"; clear that for our own scripts.
+@(Get-ChildItem (Join-Path $root '*.cmd')) + @(Get-ChildItem (Join-Path $PSScriptRoot '*.ps1')) | Unblock-File -ErrorAction SilentlyContinue
+
 Step 'Checking what this PC needs'
 $missing = @()
 if (-not (Test-DotNet11)) { $missing += '.NET 11 SDK' }
