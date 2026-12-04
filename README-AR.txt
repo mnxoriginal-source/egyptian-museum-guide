@@ -34,9 +34,9 @@
 
 على لاب جديد من GitHub (الأسهل)
 ---------------------------------
-  المشروع على GitHub (Private، محدش يشوفه غيرك):
+  المشروع على GitHub (Public، أي حد يقدر ينزّله من غير تسجيل دخول):
     https://github.com/mnxoriginal-source/egyptian-museum-guide
-  1. افتح اللينك وسجّل دخول بحسابك، وبعدين  Code  ثم  Download ZIP
+  1. افتح اللينك، وبعدين  Code  ثم  Download ZIP
   2. فك الضغط في مكان قريب ومساره قصير، مثلاً  C:\Museum   (مش جوه Downloads جوه فولدرات كتير)
   3. دبل كليك على  0-START-HERE.cmd
      لو ويندوز قال "Windows protected your PC": دوس  More info  ثم  Run anyway
