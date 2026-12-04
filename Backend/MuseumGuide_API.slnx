@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MuseumGuide_API.Tests/MuseumGuide_API.Tests.csproj" />
+  <Project Path="MuseumGuide_API/MuseumGuide_API.csproj" />
+</Solution>

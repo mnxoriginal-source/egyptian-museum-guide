@@ -1,0 +1,6 @@
+{
+  "API_BASE_URL": "http://10.0.2.2:5080",
+  "APP_ENV": "development",
+  "DEV_PREVIEW_ACCESS": "false",
+  "PUBLIC_GUIDE_BASE_URL": ""
+}

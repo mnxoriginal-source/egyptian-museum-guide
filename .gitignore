@@ -1,0 +1,32 @@
+# .NET
+bin/
+obj/
+.vs/
+*.user
+TestResults/
+Backend/MuseumGuide_API/App_Data/
+
+# Flutter build output lives in Mobile/museum_guide/.gitignore
+
+# Secrets and local data — never commit
+.env
+*.env
+!*.env.example
+.env.*
+!.env.example
+Mobile/museum_guide/env/*.json
+!Mobile/museum_guide/env/example.json
+appsettings.Production.json
+run/local-admin.txt
+
+# Tools
+.claude/
+
+# Signing keys
+*.jks
+*.keystore
+*.pfx
+*.pem
+key.properties
+
+# Release/MuseumGuide.apk is committed on purpose: the ready app for phones (under the 100 MB GitHub limit).

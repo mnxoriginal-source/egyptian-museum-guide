@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Plain HTTP is allowed at the Android level so the app can reach the museum API on a
+     PC in the same Wi-Fi (private addresses such as 192.168.x.x have no wildcard form here).
+     The app itself (AppConfig.isAcceptableApiUrl) refuses HTTP to anything that is not this
+     device or a private network address, so internet traffic always uses HTTPS. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
